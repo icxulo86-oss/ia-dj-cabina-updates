@@ -1,0 +1,10 @@
+{
+  "control_licencias_activo": false,
+  "clientes": {
+    "cliente_ejemplo": {
+      "nombre": "Discoteca Ejemplo",
+      "activo": true,
+      "fecha_vencimiento": "2027-12-31"
+    }
+  }
+}
